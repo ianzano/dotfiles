@@ -1,0 +1,105 @@
+* {
+    font-size: 16px;
+    min-height: 0;
+    border-radius: 1rem;
+    padding: 0.1rem;
+}
+
+window#waybar {
+    background: rgba(31, 31, 31, 1);
+    border: 1px solid rgba(255, 255, 255, .1);
+    color: white;
+}
+
+tooltip {
+    background: #1F1F1F;
+}
+
+tooltip label {
+    color: white;
+    background: transparent;
+}
+
+#tray {
+    padding-left: 5px;
+}
+
+#tray>.passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray>.needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #eb4d4b;
+}
+
+#workspaces label {
+    font-size: 12px;
+}
+
+#workspaces button {
+    background-color: #333;
+    transition: background-color .2s ease-out;
+    margin-left: 2px;
+    margin-right: 2px;
+    padding: 0 5px;
+}
+
+#workspaces button:hover {
+    background-color: #666;
+}
+
+#workspaces button.active {
+    background-color: #333;
+    border: 2px solid #33ccff;
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#clock {
+    padding-right: 10px;
+}
+
+#network.disconnected {
+    background-color: #f53c3c;
+}
+
+#temperature.critical {
+    background-color: #eb4d4b;
+}
+
+/*unclean*/
+#battery icon {
+    color: red;
+}
+#battery.charging,
+#battery.plugged {
+    color: #ffffff;
+    background-color: #26a65b;
+}
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+#battery.warning:not(.charging) {
+    background-color: #f53c3c;
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#battery.critical:not(.charging) {
+    background-color: #f53c3c;
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}

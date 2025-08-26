@@ -1,0 +1,23 @@
+width=500
+height=70
+location=center
+show=drun
+prompt=Buscar...
+filter_rate=100
+allow_markup=true
+no_actions=true
+halign=center
+content_haling=center
+orientation=horizontal
+valing=center
+insensitive=true
+allow_images=true
+image_size=42
+gtk_dark=true
+normal_window=false
+columns = 1
+hide_search = true
+hide_scroll = true
+y=970
+x=715
+

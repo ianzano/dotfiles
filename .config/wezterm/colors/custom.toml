@@ -1,0 +1,9 @@
+[colors]
+foreground = "white"
+background = "#282C34"
+cursor_bg = "white"
+
+selection_fg = "white"
+
+ansi = ["#000000", "#CB6666", "#55CC55", "#CDCD55", "#7795AE", "#CC55CC", "#7ACACA", "#CCCCCC"]
+brights = ["#555555", "#CB6666", "#B0B866", "#FFFF55", "#7795AE", "#FF55FF", "#55FFFF", "#FFFFFF"]

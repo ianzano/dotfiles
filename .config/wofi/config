@@ -1,0 +1,10 @@
+allow_images=true
+image_size=68
+width=800
+height=200
+insensitive=true
+mode=drun,run
+show=drun
+columns=1
+lines=6
+prompt=Find

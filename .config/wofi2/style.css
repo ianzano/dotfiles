@@ -1,0 +1,28 @@
+
+* {
+  font-family: "Segoe UI Bold";
+  font-size: 0px;
+}
+
+window {
+  background-color: rgba(40, 40, 40, 0.2);  
+}
+
+#input {
+  min-height: 0;
+  min-width: 0;
+}
+
+#text {
+
+  padding: 0px;
+  color: white;
+}
+
+#text:selected {
+  color: rgb(57, 182, 190);
+}
+
+#outer-box {
+  margin-left: -160px;
+}
